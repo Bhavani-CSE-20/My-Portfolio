@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bhavanidharan— Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">AM<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#projects" class="mob-link">Work</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag reveal">Frontend Developer</div>
+      <h1 class="hero-title reveal">
+        <span class="line">Crafting</span>
+        <span class="line accent-line">Beautiful</span>
+        <span class="line">Interfaces</span>
+      </h1>
+      <p class="hero-sub reveal">Hi, I'm <strong>Bhavanidharan</strong> — I turn ideas into pixel-perfect, performant web experiences that people love to use.</p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-wrap reveal">
+        <div class="avatar-ring"></div>
+       <div class="avatar-img">
+  <img src="bhava.png" alt="My Photo">
+</div>
+        <div class="badge badge-1"><i class="fa-brands fa-react"></i> React</div>
+        <div class="badge badge-2"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+        <div class="badge badge-3"><i class="fa-brands fa-js"></i> JS</div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Passionate about the web's <span class="highlight">visual craft</span></h2>
+          <p>I'm a frontend developer with 1.5 years of experience building responsive, accessible, and visually stunning web applications. I specialise in React, modern CSS, and performance optimization.</p>
+          <p>When I'm not writing code, I'm exploring design systems, reading about typography, or contributing to open-source projects.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num" data-target="5">0</span><span>+</span><div class="stat-label">Projects</div></div>
+            <div class="stat"><span class="stat-num" data-target="1.5">0</span><span>+</span><div class="stat-label">Years Exp.</div></div>
+            <div class="stat"><span class="stat-num" data-target="5">0</span><span>+</span><div class="stat-label">Clients</div></div>
+          </div>
+        </div>
+        <div class="about-card-wrap">
+          <div class="about-card card-teal">
+            <i class="fa-solid fa-palette"></i>
+            <h3>UI Design</h3>
+            <p>Bridging the gap between design and code with pixel-perfect attention.</p>
+          </div>
+          <div class="about-card card-orange">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Performance</h3>
+            <p>Fast-loading, optimised experiences across all devices and networks.</p>
+          </div>
+          <div class="about-card card-violet">
+            <i class="fa-solid fa-universal-access"></i>
+            <h3>Accessibility</h3>
+            <p>Inclusive interfaces built for every user, every screen, every context.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-label">02 — Skills</div>
+      <h2 class="section-title">Tools & <span class="highlight">Technologies</span></h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3 class="cat-title"><span class="cat-dot dot-teal"></span>Languages</h3>
+          <div class="skill-list">
+            <div class="skill-pill">HTML5</div>
+            <div class="skill-pill">CSS3</div>
+            <div class="skill-pill">JavaScript</div>
+            <div class="skill-pill">TypeScript</div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><span class="cat-dot dot-orange"></span>Frameworks</h3>
+          <div class="skill-list">
+            <div class="skill-pill">React</div>
+            <div class="skill-pill">Next.js</div>
+            <div class="skill-pill">Vue.js</div>
+            <div class="skill-pill">Tailwind CSS</div>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="cat-title"><span class="cat-dot dot-violet"></span>Tools</h3>
+          <div class="skill-list">
+            <div class="skill-pill">Git & GitHub</div>
+            <div class="skill-pill">Figma</div>
+            <div class="skill-pill">Webpack</div>
+            <div class="skill-pill">Vite</div>
+          </div>
+        </div>
+      </div>
+      <div class="bars-wrap">
+        <div class="bar-item">
+          <div class="bar-label"><span>React / Next.js</span><span class="bar-pct">92%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="92" style="background:var(--teal)"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>CSS / Animations</span><span class="bar-pct">95%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="95" style="background:var(--orange)"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>JavaScript / TypeScript</span><span class="bar-pct">88%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="88" style="background:var(--violet)"></div></div>
+        </div>
+        <div class="bar-item">
+          <div class="bar-label"><span>UI/UX Design</span><span class="bar-pct">80%</span></div>
+          <div class="bar-track"><div class="bar-fill" data-width="80" style="background:var(--coral)"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label">03 — Work</div>
+      <h2 class="section-title">Selected <span class="highlight">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card" data-color="teal">
+          <div class="project-top">
+            <div class="project-icon" style="background:var(--teal-light)"><i class="fa-solid fa-store" style="color:var(--teal)"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">ShopFlow</h3>
+          <p class="project-desc">A sleek e-commerce platform built with Next.js and Tailwind CSS. Features cart, wishlist, payments, and animated product cards.</p>
+          <div class="project-tags">
+            <span>Next.js</span><span>Tailwind</span><span>Stripe</span>
+          </div>
+        </div>
+
+        <div class="project-card featured" data-color="orange">
+          <div class="project-featured-badge">Featured</div>
+          <div class="project-top">
+            <div class="project-icon" style="background:var(--orange-light)"><i class="fa-solid fa-chart-line" style="color:var(--orange)"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">DataViz Dashboard</h3>
+          <p class="project-desc">A real-time analytics dashboard with interactive charts, dark/light modes, and draggable widgets. Used by 500+ companies.</p>
+          <div class="project-tags">
+            <span>React</span><span>D3.js</span><span>TypeScript</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-color="violet">
+          <div class="project-top">
+            <div class="project-icon" style="background:var(--violet-light)"><i class="fa-solid fa-pen-nib" style="color:var(--violet)"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Blogged</h3>
+          <p class="project-desc">A minimal blogging platform with MDX support, syntax highlighting, dark mode, and a custom CMS built with React.</p>
+          <div class="project-tags">
+            <span>React</span><span>MDX</span><span>Sanity</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-color="coral">
+          <div class="project-top">
+            <div class="project-icon" style="background:var(--coral-light)"><i class="fa-solid fa-mobile-screen" style="color:var(--coral)"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" title="Live"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">TaskMate</h3>
+          <p class="project-desc">A Kanban-style task manager with drag-and-drop, subtasks, labels, and smooth animations. PWA-ready for mobile use.</p>
+          <div class="project-tags">
+            <span>Vue.js</span><span>Pinia</span><span>GSAP</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label">04 — Contact</div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <h2 class="section-title">Let's build something <span class="highlight">great</span> together</h2>
+          <p>Have a project in mind or just want to chat? Drop me a message and I'll get back to you within 24 hours.</p>
+          <div class="contact-info">
+            <div class="contact-item"><i class="fa-solid fa-envelope" style="color:var(--teal)"></i><span>bhavani@dharan.dev</span></div>
+            <div class="contact-item"><i class="fa-solid fa-location-dot" style="color:var(--orange)"></i><span>Coimbatore, TN</span></div>
+            <div class="contact-item"><i class="fa-solid fa-circle-check" style="color:var(--violet)"></i><span>Available for freelance</span></div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-dribbble"></i></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Bhavani PV" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="bhavani@example.com" required />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            <div class="form-success" id="form-success">
+              <i class="fa-solid fa-circle-check"></i> Message sent! I'll be in touch soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">AM<span class="dot">.</span></div>
+      <p class="footer-copy">© 2025 Bhavanidharan. Designed & built with <span style="color:var(--coral)">♥</span></p>
+      <a href="#hero" class="back-top"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
